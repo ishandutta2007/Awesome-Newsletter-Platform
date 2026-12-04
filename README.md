@@ -85,6 +85,7 @@ The table below ranks major SaaS newsletter and email marketing providers sorted
 | **[EmailOctopus](https://emailoctopus.com/)** | **~$1.6M ARR** (Bootstrapped) | Lightweight, cost-effective email marketing platform designed for newsletters, subscriber lists, campaigns, and API integrations. | $9/mo (Pro plan, billed annually) or $10/mo (monthly) for up to 1,000 subscribers and 10,000 emails/month | Free forever (Starter plan): Up to 2,500 subscribers and 10,000 email sends/month |
 | **[Audienceful](https://www.audienceful.com/)** | **~$1.0M est. ARR** (Bootstrapped) | Lightweight Notion-style newsletter platform designed for audience management, content syndication, and minimal publishing workflows. | $29/mo (Essentials plan, billed annually) or $39/mo (monthly) for up to 3,000 contacts | Free forever: Up to 1,000 contacts, 1 team collaborator, and 1 automated journey (Audienceful branding included) |
 | **[Buttondown](https://buttondown.com/)** | **~$400K ARR** (Bootstrapped) | Minimalist, markdown-first newsletter tool built for developers, writers, and technical publishers. | $9/mo (Basic plan) for up to 1,000 subscribers | Free forever: Up to 100 subscribers, unlimited email sends, web archive, and RSS-to-email |
+| **[Elma](https://elma.sh)** | Early-stage (Bootstrapped) | Email platform for SaaS teams that runs transactional email, newsletters and event-triggered journeys on one shared contact graph, with a simple sending API. | Free; paid plans scale with volume | Free tier with 1,000 credits/month |
 
 
 
